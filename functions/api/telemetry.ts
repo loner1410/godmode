@@ -32,7 +32,7 @@ interface Env {
   HF_TOKEN: string
   HF_DATASET_REPO: string
   HF_DATASET_BRANCH?: string
-  TELEMETRY_KV?: KVNamespace
+  TELEMETRY_KV?: any
   TELEMETRY_FLUSH_SECRET?: string
 }
 
